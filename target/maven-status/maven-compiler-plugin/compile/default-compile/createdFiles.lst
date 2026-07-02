@@ -1,0 +1,10 @@
+com\company\ems\controller\EmployeeController.class
+com\company\ems\exception\DuplicateEmailException.class
+com\company\ems\repository\EmployeeRepository.class
+com\company\ems\service\EmployeeService.class
+com\company\ems\service\EmployeeServiceImpl.class
+com\company\ems\EmployeeManagementApplication.class
+com\company\ems\entity\Employee.class
+com\company\ems\dto\EmployeeSummaryDto.class
+com\company\ems\exception\GlobalExceptionHandler.class
+com\company\ems\exception\EmployeeNotFoundException.class
